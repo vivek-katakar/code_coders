@@ -1,0 +1,6 @@
+{
+  "name": "BriefReady",
+  "description": "AI-powered project clarity and risk intelligence platform for freelancers and agencies. Turn vague client requests into clear, actionable, risk-free project briefs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
